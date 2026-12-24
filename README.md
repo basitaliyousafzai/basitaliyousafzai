@@ -327,16 +327,16 @@ public sealed record EngineerProfile : SoftwareEngineer
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3>💠 <a href="https://github.com/basitaliyousafzai/Khata">Khata</a></h3>
-<p>Khata — a high-performance Python application engineered by Basit Ali.</p>
-<p><img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/%E2%98%85%20Stars-0-f59e0b?style=flat-square" alt="Stars" /> <img src="https://img.shields.io/badge/Updated-Dec%202026-0ea5e9?style=flat-square" alt="Last updated" /></p>
-<a href="https://github.com/basitaliyousafzai/Khata"><img src="https://img.shields.io/badge/-View%20Code-1e293b?style=flat-square&logo=github&logoColor=white" alt="View code" /></a>
-</td>
-<td width="50%" valign="top">
 <h3>💠 <a href="https://github.com/basitaliyousafzai/Khushbooo">Khushbooo</a></h3>
 <p>Khushbooo — a high-performance TypeScript application engineered by Basit Ali.</p>
 <p><img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/%E2%98%85%20Stars-0-f59e0b?style=flat-square" alt="Stars" /> <img src="https://img.shields.io/badge/Updated-Dec%202026-0ea5e9?style=flat-square" alt="Last updated" /></p>
 <a href="https://github.com/basitaliyousafzai/Khushbooo"><img src="https://img.shields.io/badge/-View%20Code-1e293b?style=flat-square&logo=github&logoColor=white" alt="View code" /></a> <a href="https://khushbooo.vercel.app"><img src="https://img.shields.io/badge/-Live%20Demo-22c55e?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" /></a>
+</td>
+<td width="50%" valign="top">
+<h3>💠 <a href="https://github.com/basitaliyousafzai/Khata">Khata</a></h3>
+<p>Khata — a high-performance Python application engineered by Basit Ali.</p>
+<p><img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/%E2%98%85%20Stars-0-f59e0b?style=flat-square" alt="Stars" /> <img src="https://img.shields.io/badge/Updated-Dec%202026-0ea5e9?style=flat-square" alt="Last updated" /></p>
+<a href="https://github.com/basitaliyousafzai/Khata"><img src="https://img.shields.io/badge/-View%20Code-1e293b?style=flat-square&logo=github&logoColor=white" alt="View code" /></a>
 </td>
 </tr>
 <tr>
